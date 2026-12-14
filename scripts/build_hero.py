@@ -274,7 +274,7 @@ INFO = [
     ("rule", "-" * 12),
     ("kv", "role", "Founding Engineer · Full-Stack Engineer"),
     ("kv", "company", "Offbook · offbook.in"),
-    ("kv", "based", "Gurugram, India"),
+    ("kv", "based", "Ahmedabad, India"),
     ("kv", "builds", "AI agents, the backends they run on,"),
     ("cont", "and the checks that prove they did the work"),
     ("kv", "stack", "Python · Swift · TypeScript · Rust"),
@@ -322,7 +322,7 @@ def build_svg(grid, palette, cols):
     a(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W_VIEW} {H_VIEW}" '
       f'role="img" aria-label="Terminal window: an ASCII-art portrait of Tohin Majumder\'s '
       f'avatar, a cartoon ape in a red beanie, next to neofetch-style info. Founding '
-      f'Engineer and Full-Stack Engineer at Offbook. Based in Gurugram, India. Builds AI '
+      f'Engineer and Full-Stack Engineer at Offbook. Based in Ahmedabad, India. Builds AI '
       f'agents, their backends, and the checks that prove they did the work.">')
     a("<title>tohin@island: neofetch</title>")
     css = [
