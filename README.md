@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tohinisland.vercel.app/">
-    <img src="./assets/hero.svg" width="100%" alt="A terminal window. On the left, Tohin Majumder's profile picture drawn in ASCII characters: a cartoon ape in a red beanie. On the right: role, AI Backend Engineer. Based in Gurugram, India. Builds AI agents, the backends they run on, and the checks that prove they did the work. Stack: Python, Swift, TypeScript, Rust.">
+    <img src="./assets/hero.svg" width="100%" alt="A terminal window. On the left, Tohin Majumder's profile picture drawn in ASCII characters: a cartoon ape in a red beanie. On the right: role, Founding Engineer and Full-Stack Engineer. Company, Offbook. Based in Gurugram, India. Builds AI agents, the backends they run on, and the checks that prove they did the work. Stack: Python, Swift, TypeScript, Rust.">
   </a>
 </p>
 
@@ -10,9 +10,9 @@
 
 <img src="./assets/headers/about.svg" width="100%" alt="About">
 
-Hi, I'm **Tohin Majumder**, an AI backend engineer in Gurugram, India. I build AI agents, the backends they run on, and the checks that prove they did the work.
+Hi, I'm **Tohin Majumder**, a full-stack engineer in Gurugram, India. I build AI agents, the backends they run on, and the checks that prove they did the work.
 
-Right now I design and ship the agentic AI microservice behind [O3 Origin](https://www.o3origin.com), and the backend it runs on. I'm open to roles in AI engineering, AI backend engineering, distributed systems and applied AI, in India or remote.
+Right now I'm a founding engineer at [Offbook](https://offbook.in). Before that, I designed and shipped the agentic AI microservice behind [O3 Origin](https://www.o3origin.com), and the backend it runs on.
 
 - **IEEE ISAECT 2025:** WalkGuardian, path-boundary detection with YOLOv8 (AP@0.5 95.6%, 50 FPS)
 - **Hackathon winner:** AI Coach, a schema-validated LLM feedback pipeline

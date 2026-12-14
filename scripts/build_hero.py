@@ -272,14 +272,14 @@ COMMAND = "neofetch --ascii ~/avatar.png"
 INFO = [
     ("title", "tohin@island"),
     ("rule", "-" * 12),
-    ("kv", "role", "AI Backend Engineer"),
+    ("kv", "role", "Founding Engineer · Full-Stack Engineer"),
+    ("kv", "company", "Offbook · offbook.in"),
     ("kv", "based", "Gurugram, India"),
     ("kv", "builds", "AI agents, the backends they run on,"),
     ("cont", "and the checks that prove they did the work"),
     ("kv", "stack", "Python · Swift · TypeScript · Rust"),
     ("kv", "study", "B.Tech CSE (AI & ML), Sharda University, 2026"),
     ("kv", "paper", "IEEE ISAECT 2025 · WalkGuardian"),
-    ("kv", "open to", "AI engineering · AI backend · distributed systems"),
     ("gap",),
     ("swatch",),
 ]
@@ -321,9 +321,9 @@ def build_svg(grid, palette, cols):
     a = o.append
     a(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W_VIEW} {H_VIEW}" '
       f'role="img" aria-label="Terminal window: an ASCII-art portrait of Tohin Majumder\'s '
-      f'avatar, a cartoon ape in a red beanie, next to neofetch-style info. AI Backend '
-      f'Engineer in Gurugram, India, building AI agents, their backends, and the checks '
-      f'that prove they did the work.">')
+      f'avatar, a cartoon ape in a red beanie, next to neofetch-style info. Founding '
+      f'Engineer and Full-Stack Engineer at Offbook. Based in Gurugram, India. Builds AI '
+      f'agents, their backends, and the checks that prove they did the work.">')
     a("<title>tohin@island: neofetch</title>")
     css = [
         f"text{{font-family:{FONT};font-variant-ligatures:none;}}",
